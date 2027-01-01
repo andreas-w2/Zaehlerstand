@@ -1,0 +1,19 @@
+{
+  "domain": "zaehlerstand",
+  "name": "Zählerstand",
+  "codeowners": [
+    "andreas-w2"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "sensor",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/andreas-w2/Zaehlerstand",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/andreas-w2/Zaehlerstand/issues",
+  "version": "1.0.0"
+}
