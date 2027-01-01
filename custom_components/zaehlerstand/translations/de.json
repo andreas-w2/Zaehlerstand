@@ -1,0 +1,7 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Die Integration ist bereits konfiguriert."
+    }
+  }
+}
